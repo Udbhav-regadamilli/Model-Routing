@@ -1,7 +1,7 @@
 [project]
 name = "model-routing"
 version = "0.1.0"
-description = "Add your description here"
+description = "Experimental Streamlit app that routes prompts among local Ollama models using system context."
 readme = "README.md"
 requires-python = ">=3.12"
 authors = [
@@ -14,3 +14,4 @@ dependencies = [
     "requests>=2.34.2",
     "streamlit>=1.68.0",
 ]
+
